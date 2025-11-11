@@ -1,0 +1,218 @@
+
+body{   /* Aquí especificarem que el fons de la pàgina es vegi groga*/
+    
+    background-color: rgb(247, 218, 55);
+    font-family: Verdana, Arial, sans-serif; font-size: 1em;
+
+}
+
+#general{
+/*Per a tota l'estructura on hi haura text especifiquem els marges juntaments
+amb l'elecció de color que volem fer que es mostri la zona del text on estira posat*/
+    background-color:rgb(245, 245, 245);
+    width: 90%;
+    margin:auto;
+    padding: auto;
+    border: 1px;
+    
+}
+
+
+#header{/*com al html he linkeat la imatge, decidirem el fondo del header i el tamany*/ 
+    background-color:rgb(87, 81, 81);
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+    
+    
+}
+
+nav{
+    /*Modifiquem aqui la barra de navegació, que la voldrem tenir separada del header
+    amb un marge per la part de d'alt*/
+    background-color: rgb(87, 81, 81);
+    margin-top: 20px;
+    padding: 5px;
+    text-align: center;
+
+}
+
+nav a{
+    justify-content: center;
+    margin: auto;
+    padding: 5px;
+}
+
+a:link{ /*aixo es quan el link no ha sigut seleccionat, cosa que poso el text-decoration:none
+    per a treure el subratllat que ve per defecte amb els links*/
+
+    color: orange;
+    text-decoration: none;
+    
+    
+    
+}
+
+a:visited{ /*quan el link ja ha sigut visitat*/
+    color: orange;
+}
+
+a:hover{ /*quan paso el ratoli per lo link com es veura, aplico el color de la base del text*/
+    color: white;
+    text-decoration-line: none;
+
+}
+
+h2{
+    font-weight: bolder;
+    color: rgb(98, 134, 202);
+}
+    
+.data {
+/* EL que vull es que la data i l'hora, s'apliqui un borde amb dos linees a dalt i abaix, per tant ajusto el tamany
+de la area amb el width, ajusto la llargada del area amb el margin i amb el padding la localització del text dintre del area.
+*/
+    
+    width: auto;
+    margin: 20px auto;
+    padding: 30px;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    text-align: left;
+    
+}       
+/*he aplicat dos classes als iconos dins del div on he aplicat la data, per a poder modificar la seva grandaria 
+dintre del area delimitada del div on estan dins*/
+.icono1{
+    margin-left: 10px;
+    width: 20px;
+    
+}
+.icono2{
+    width: 20px;
+
+}
+
+.primeraimatge{ /*He creat una class per a la imatge i he fet que s'ajuste al body
+    i fent que el tamany sigui automatic per a quan tregui la pantalla completa d'adapti al body (que era un problema
+    que tenia, que quan treia pantalla completa la imatge sobreixia el body, no estaba adaptat)*/
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    height: auto;
+    margin: auto;
+
+}
+
+
+#article{
+    /*Li dono a tot aquest div, que es el text, com es mostrara, ajustant automaticament l'amplada,
+    amb uns marges per a que no s'aquegui el text amb el límit del area del body. Per ultim, aplicant el justify
+    per a que el paragraf es vegi alineat amb el marge*/
+    width: auto;
+    margin: 5px;
+    padding:10px;
+    text-align:justify; 
+
+}
+    
+footer{ /*Per al footer he creat un nou div per a que vagi independent al ser una part important de l'estructura web
+    . Per tant, dintre del div, he posat el footer que vull q es mostre de color violeta independentment del color del body*/
+
+    background-color: blueviolet;
+    display: flexbox;
+    margin: auto;
+    text-align: center;
+}
+
+#Llistat{
+    
+    margin: 5px;
+    padding: 5px;
+
+
+}
+
+.Llistatcomplet{
+   
+    display: flex;flex-direction: row;
+    width: auto;
+    
+}
+
+#llistesnom{
+    margin: 5px;
+    padding: 5px;
+}
+
+#llistesnom ul li{
+    list-style-type: circle;
+    
+}
+
+.ul{
+   
+    display: flex;flex-direction: column ;
+        
+               
+}
+
+.liicono{
+    list-style-image: url(img/icono-cine.png);
+    color: rgb(111, 186, 230);
+}
+
+.blocimatge{
+    display: flex;flex-direction:column;
+    margin: 5%;
+    padding: 10px;
+    width: 650 px;
+    height: 800 px;
+
+}  
+
+.blocimatge img{
+
+    margin-bottom: 20px;
+    width: 50%;
+   
+}
+
+
+#definicions dl{
+   
+    text-align: justify;
+    padding: 15px;
+    
+}
+
+#definicions dl dt{
+    margin-top: 10px;
+    font-weight: bolder;
+    
+}
+
+.imatgesdefinicions {
+
+    text-align: center;
+
+}
+
+.imatgesdefinicions img {
+    width: 100px;
+    height: 150px;
+    margin-top: 10px;
+    
+
+}
+
+
+#caixa{
+
+    background-color: rgb(117, 107, 107);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+
+    
+}
